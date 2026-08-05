@@ -54,7 +54,7 @@ input,textarea{outline:none}
 <div id="root"></div>
 <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
 <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
-<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7/babel.min.js"></script>
 <script type="text/babel" data-presets="react">
 const CFG={"slug": "credit-score-explicavel", "titulo": "Credit Score Explicável", "vertical": "Finanças", "descricao": "Motor de score de crédito com explicabilidade SHAP em tempo real. Analisa renda, histórico e comportamento para aprovar crédito com transparência regulatória BACEN.", "ia": ["Machine Learning", "XGBoost", "SHAP", "Explainable AI"], "demo": "credit", "fonte": "Banco Central + Serasa Experian", "fonteUrl": "https://www.bcb.gov.br", "kpis": [{"label": "AUC-ROC", "value": "0.94", "delta": "+0.06"}, {"label": "Aprovação", "value": "68%", "delta": "+12%"}, {"label": "Inadimplência", "value": "2.1%", "delta": "-1.4%"}, {"label": "Decisão", "value": "< 80ms", "delta": ""}], "chartType": "gauge", "chartLabel": "Score de Crédito", "series": [61.6, 67.3, 71.7, 74.1, 74.1, 71.8, 68.1, 64.0, 60.8, 59.4, 60.5, 71.8, 76.9, 82.7, 88.0, 91.6, 93.0, 91.9, 88.9, 84.8, 81.0, 78.5, 78.1, 80.2], "features": ["Score 0-1000 com faixas de risco BACEN", "Explicação SHAP por fator", "Simulação de cenários what-if", "Compliance Resolução CMN 4.557"], "color": "#10b981", "icon": "💰", "portfolioUrl": "https://jhondados.github.io/portfolio", "githubUser": "jhondados"};
 const {useState,useEffect,useRef,useMemo}=React;
